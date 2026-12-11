@@ -1,0 +1,44 @@
+scheduler/resource/standard/seed_peer_test.go
+  s_5944697a036a38::t_71b03b0ceec183 143,216,295,521,574,692,968
+scheduler/resource/standard/seed_peer_cache_test.go
+  s_5944697a036a38::t_68039ff697a0e3 1-23,25-61,63-88,90-92,94-130,132-163,167-170,189-200,229-236,238,240-242,246-253,257-261,265-285,289-313,344-349,351-354,364,370-372
+  s_5944697a036a38::t_976fde29ccd2a9 24,62,89,93,131,179-188,314-343,350,355-363,365-369
+  s_5944697a036a38::t_38f7379a9c1364 201-228,237,239,286-288
+  s_5944697a036a38::t_e9e58189c69736 164-166,171-178,254-256
+  s_5944697a036a38::t_afd5491318c46a 243-245,262-264
+scheduler/resource/standard/seed_peer.go
+  s_5944697a036a38::t_1a1beb1cd62404 67,240-241
+  s_5944697a036a38::t_7c402092a7032e 225-226
+  s_5944697a036a38::t_fd84ca176917dc 232-234,274-275
+  s_5944697a036a38::t_98992a6600ef12 66,68,102-104,131,133,174,183-224,227-231,235-239,242-273,276-287
+  s_5944697a036a38::t_7fe0847f9ec6a6 288
+scheduler/resource/standard/peer.go
+  s_5944697a036a38::t_48675e0d175671 204-207
+test/README.md
+  s_5944697a036a38::t_b958f8e8827b5e 54-61
+scheduler/resource/standard/resource.go
+  s_5944697a036a38::t_98992a6600ef12 106
+scheduler/service/service_v2.go
+  s_5944697a036a38::t_b958f8e8827b5e 1881
+  s_5944697a036a38::t_48675e0d175671 1858-1860,1874-1880,1882-1888,2109,2127
+scheduler/service/seed_cache_test.go
+  s_5944697a036a38::t_d9382b0f8d69e9 32-119
+  s_5944697a036a38::t_f78d02fbbcfff9 139-155,163,171
+  s_5944697a036a38::t_50fea75af8ff90 1-31,120-138,156-162,164-170,172-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7a404eaf4f4ed2fdb74e88e42dfa3f84138e32d1",
+  "prompts": {},
+  "sessions": {
+    "s_5944697a036a38": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a187a9-7a67-7c53-87b3-6e0e0ba1d26b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "darsy.hl <darsy.hl@antgroup.com>"
+    }
+  }
+}
