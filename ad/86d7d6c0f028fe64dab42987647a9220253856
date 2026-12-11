@@ -1,0 +1,36 @@
+test/README.md
+  s_244ea83375f272::t_f7f8dd7f47984e 48-51
+test/e2e/util/scheduler.go
+  s_244ea83375f272::t_579aa0b6bfd195 246
+  s_244ea83375f272::t_f33011202b8063 192-193,207-217
+  s_244ea83375f272::t_f7f8dd7f47984e 29,43-47,176-191,194-206,218-245,247-273,276
+  s_244ea83375f272::t_4552dd38a703b3 274-275
+  s_244ea83375f272::t_00702cb52b0a29 277
+test/e2e/scheduler_test.go
+  s_244ea83375f272::t_f7f8dd7f47984e 156
+test/e2e/util/scheduler_test.go
+  s_244ea83375f272::t_ad492f1f051d04 1-53,65-93
+  s_244ea83375f272::t_f33011202b8063 54-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ad86d7d6c0f028fe64dab42987647a9220253856",
+  "prompts": {},
+  "sessions": {
+    "s_244ea83375f272": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26339-6d28-73a1-9205-32723e2b25a3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "darsy.hl <darsy.hl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_579aa0b6bfd195": 4,
+    "t_ad492f1f051d04": 4,
+    "t_f33011202b8063": 4,
+    "t_f7f8dd7f47984e": 4
+  }
+}
